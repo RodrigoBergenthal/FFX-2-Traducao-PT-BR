@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **Projeto evoluído e unificado!** Este repositório foi arquivado para preservar histórico e estrelas.  
+> Agora toda a tradução de **Final Fantasy X + Final Fantasy X-2 (+ Last Mission)** está reunida no novo instalador/atualizador open-source em **C# / .NET 8** (apenas **17,7 MB**, validação SHA-256 e atualização automática):  
+> 👉 **[RodrigoBergenthal/FFX-FFX2-Launcher-PT-BR](https://github.com/RodrigoBergenthal/FFX-FFX2-Launcher-PT-BR)**
+
+---
 <h1 align="center">Final Fantasy X-2 HD Remaster — Tradução PT-BR</h1>
 
 <p align="center">
