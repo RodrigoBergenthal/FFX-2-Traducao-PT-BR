@@ -5,15 +5,17 @@
   <strong>FINAL FANTASY X-2 HD Remaster</strong> para Steam, Windows e Steam Deck / Linux.
 </p>
 
-## Download (v1.1.3)
+## Download (v1.2)
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| **FFX2-Traducao-PTBR-Setup.exe** | Instalador Windows (recomendado) | [**Baixar**](https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.1.3/FFX2-Traducao-PTBR-Setup.exe) |
-| **FFX-2-Traducao-PT-BR-v1.1.1.zip** | Pacote manual (Steam Deck / Linux) | [**Baixar**](https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.1.1/FFX-2-Traducao-PT-BR-v1.1.1.zip) |
+| **FFX2-Traducao-PTBR-Setup.exe** | Instalador Windows (recomendado) | [**Baixar**](https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.2/FFX2-Traducao-PTBR-Setup.exe) |
+| **FFX-2-Traducao-PT-BR-v1.2.zip** | Pacote manual (Steam Deck / Linux / Windows) | [**Baixar**](https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.2/FFX-2-Traducao-PT-BR-v1.2.zip) |
 | Todas as versões | Histórico completo | [**Releases**](https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases) |
 
-**SHA-256 do instalador v1.1.3:** `999960c686002b4b23e661c8f58b4b5a32d1a8b5716c710ca22937a63cf37a0e`
+**SHA-256 (v1.2):**
+- `FFX2-Traducao-PTBR-Setup.exe`: `8cba3e529fd86b17e4ece4af89d910d3752ea1f72235e1036a1d9f3ea7233d72`
+- `FFX-2-Traducao-PT-BR-v1.2.zip`: `fe2cb87b577ff263f38e5f4277ccffdb03fdc73fd7c9f49e9f32b3f3ec959266`
 
 <p align="center">
   <a href="https://manoxande.github.io/FFX-2-Traducao-PT-BR/"><strong>Site do projeto e tutorial</strong></a>
@@ -22,8 +24,10 @@
 > **Aviso:** este projeto não possui vínculo, autorização, patrocínio ou endosso da Square Enix.
 > O jogo original e atualizado da Steam é obrigatório.
 
-## Melhorias recentes do instalador (v1.1.1 → v1.1.3)
+## Novidades da v1.2
 
+- **Compatível com a atualização da Steam de 10/09/2026:** loader `ff10-file-loader.dll` atualizado com os novos offsets (via `ManoXande` v1.2 / PR #10 por `MarcioVinicius`), corrigindo o jogo voltando para inglês
+- **Correções de texto e estabilidade:** corrigidos `"Message error!"` em falas e o travamento ao abrir o baú da casa da Dona, em Kilika
 - **Busca inteligente** da pasta do jogo nas bibliotecas da Steam (registro, `libraryfolders.vdf`, varredura de discos)
 - **Validação correta** do `FFX2_Data.vbf` em `data\` (layout real da instalação Steam)
 - **Botão estilizado** “Buscar jogo automaticamente” no tema FFX-2 (azul oceano + borda dourada, 994×48 px)

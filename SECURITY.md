@@ -6,19 +6,20 @@ Os arquivos de instalação devem ser obtidos somente pela página de Releases d
 
 **https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases**
 
-Links diretos da versão mais recente (v1.1.3):
+Links diretos da versão mais recente (v1.2):
 
-- Instalador Windows: https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.1.3/FFX2-Traducao-PTBR-Setup.exe
-- Pacote manual ZIP (v1.1.1): https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.1.1/FFX-2-Traducao-PT-BR-v1.1.1.zip
+- Instalador Windows: https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.2/FFX2-Traducao-PTBR-Setup.exe
+- Pacote manual ZIP (v1.2): https://github.com/RodrigoBergenthal/FFX-2-Traducao-PT-BR/releases/download/v1.2/FFX-2-Traducao-PT-BR-v1.2.zip
 
 Não baixe de cópias reenviadas por terceiros em fóruns, Discord ou sites espelho.
 
 ## Verificação SHA-256
 
-Cada Release informa nome, tamanho e hash SHA-256. Exemplo para o instalador v1.1.3:
+Cada Release informa nome, tamanho e hash SHA-256. Valores da v1.2:
 
 ```
-999960c686002b4b23e661c8f58b4b5a32d1a8b5716c710ca22937a63cf37a0e
+8cba3e529fd86b17e4ece4af89d910d3752ea1f72235e1036a1d9f3ea7233d72  FFX2-Traducao-PTBR-Setup.exe
+fe2cb87b577ff263f38e5f4277ccffdb03fdc73fd7c9f49e9f32b3f3ec959266  FFX-2-Traducao-PT-BR-v1.2.zip
 ```
 
 No Windows, o hash pode ser conferido pelo PowerShell:
@@ -31,7 +32,7 @@ No Linux ou Steam Deck:
 
 ```bash
 sha256sum FFX2-Traducao-PTBR-Setup.exe
-sha256sum FFX-2-Traducao-PT-BR-v1.1.1.zip
+sha256sum FFX-2-Traducao-PT-BR-v1.2.zip
 ```
 
 ## Instalador sem assinatura digital

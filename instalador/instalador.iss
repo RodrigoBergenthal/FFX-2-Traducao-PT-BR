@@ -1,4 +1,4 @@
-; Instalador da tradução PT-BR — FINAL FANTASY X-2 HD Remaster (Steam)
+﻿; Instalador da tradução PT-BR — FINAL FANTASY X-2 HD Remaster (Steam)
 ; Copia apenas arquivos da tradução para a pasta do jogo, sem alterar dados originais.
 ;
 ; Histórico de correções relevantes:
@@ -7,6 +7,7 @@
 ; v1.1.1 — busca inteligente + validação correta do VBF em data\
 ; v1.1.2 — botão "Buscar jogo automaticamente" estilizado (tema FFX-2)
 ; v1.1.3 — botão com largura dobrada (994px) para melhor proporção visual
+; v1.2 — compatível com a atualização da Steam de 10/09/2026 (loader atualizado + correções de Kilika/"Message error!")
 ;
 ; Layout real da instalação Steam (AppID 359870):
 ;   ...\FINAL FANTASY FFX&FFX-2 HD Remaster\
@@ -23,7 +24,7 @@
 ;   Prioridade: candidato com exe + vbf > candidato só com exe
 
 #define MyAppName "Tradução PT-BR - FINAL FANTASY X-2 HD Remaster"
-#define MyAppVersion "1.1.3"
+#define MyAppVersion "1.2"
 #define MyAppPublisher "Carlos Alexandre de Oliveira"
 #define NomePastaJogo "FINAL FANTASY FFX&FFX-2 HD Remaster"
 #define SteamAppId "359870"
